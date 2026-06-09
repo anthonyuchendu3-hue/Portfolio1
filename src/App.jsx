@@ -248,7 +248,7 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
-  // AJAX Contact Form Handler - No Redirect
+  // ✅ UPDATED: AJAX Contact Form Handler with your NEW Formspree endpoint
   const handleContactSubmit = async (e) => {
     e.preventDefault()
     setIsSubmitting(true)
@@ -257,7 +257,7 @@ function App() {
     const formData = new FormData(e.target)
 
     try {
-      const response = await fetch('https://formspree.io/f/maqvlnjd', {
+      const response = await fetch('https://formspree.io/f/xqeobwke', {  // ✅ UPDATED ENDPOINT
         method: 'POST',
         body: formData,
         headers: {
